@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_orderbook_replay_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_orderbook_replay" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="286,432.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="288,960.001 ns"></ZoomEndTime>
+      <Cursor1Time time="288,522.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="184"></NameColumnWidth>
+      <ValueColumnWidth column_width="72"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="21" />
+   <wvobject fp_name="/tb_orderbook_replay/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_orderbook_replay/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_orderbook_replay/parser_event" type="array">
+      <obj_property name="ElementShortName">parser_event[127:0]</obj_property>
+      <obj_property name="ObjectShortName">parser_event[127:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_orderbook_replay/parser_event_valid" type="logic">
+      <obj_property name="ElementShortName">parser_event_valid</obj_property>
+      <obj_property name="ObjectShortName">parser_event_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_orderbook_replay/parser_input_ready" type="logic">
+      <obj_property name="ElementShortName">parser_input_ready</obj_property>
+      <obj_property name="ObjectShortName">parser_input_ready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_orderbook_replay/parsed_valid" type="logic">
+      <obj_property name="ElementShortName">parsed_valid</obj_property>
+      <obj_property name="ObjectShortName">parsed_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_orderbook_replay/parsed_ready" type="logic">
+      <obj_property name="ElementShortName">parsed_ready</obj_property>
+      <obj_property name="ObjectShortName">parsed_ready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_orderbook_replay/parsed_type" type="array">
+      <obj_property name="ElementShortName">parsed_type[2:0]</obj_property>
+      <obj_property name="ObjectShortName">parsed_type[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_orderbook_replay/parsed_side" type="logic">
+      <obj_property name="ElementShortName">parsed_side</obj_property>
+      <obj_property name="ObjectShortName">parsed_side</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_orderbook_replay/parsed_order_id" type="array">
+      <obj_property name="ElementShortName">parsed_order_id[31:0]</obj_property>
+      <obj_property name="ObjectShortName">parsed_order_id[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_orderbook_replay/parsed_quantity" type="array">
+      <obj_property name="ElementShortName">parsed_quantity[31:0]</obj_property>
+      <obj_property name="ObjectShortName">parsed_quantity[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_orderbook_replay/parsed_price" type="array">
+      <obj_property name="ElementShortName">parsed_price[31:0]</obj_property>
+      <obj_property name="ObjectShortName">parsed_price[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_orderbook_replay/book_ready" type="logic">
+      <obj_property name="ElementShortName">book_ready</obj_property>
+      <obj_property name="ObjectShortName">book_ready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_orderbook_replay/book_valid" type="logic">
+      <obj_property name="ElementShortName">book_valid</obj_property>
+      <obj_property name="ObjectShortName">book_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_orderbook_replay/update_done" type="logic">
+      <obj_property name="ElementShortName">update_done</obj_property>
+      <obj_property name="ObjectShortName">update_done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_orderbook_replay/best_bid" type="array">
+      <obj_property name="ElementShortName">best_bid[31:0]</obj_property>
+      <obj_property name="ObjectShortName">best_bid[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_orderbook_replay/best_bid_size" type="array">
+      <obj_property name="ElementShortName">best_bid_size[31:0]</obj_property>
+      <obj_property name="ObjectShortName">best_bid_size[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_orderbook_replay/best_ask" type="array">
+      <obj_property name="ElementShortName">best_ask[31:0]</obj_property>
+      <obj_property name="ObjectShortName">best_ask[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_orderbook_replay/best_ask_size" type="array">
+      <obj_property name="ElementShortName">best_ask_size[31:0]</obj_property>
+      <obj_property name="ObjectShortName">best_ask_size[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_orderbook_replay/sim_latency_cycles" type="array">
+      <obj_property name="ElementShortName">sim_latency_cycles[31:0]</obj_property>
+      <obj_property name="ObjectShortName">sim_latency_cycles[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_orderbook_replay/G_MAX_EVENTS" type="other">
+      <obj_property name="ElementShortName">G_MAX_EVENTS</obj_property>
+      <obj_property name="ObjectShortName">G_MAX_EVENTS</obj_property>
+   </wvobject>
+</wave_config>

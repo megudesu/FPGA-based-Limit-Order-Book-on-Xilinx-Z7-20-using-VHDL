@@ -1,0 +1,115 @@
+{
+  "schema": "xilinx.com:schema:json_instance:1.0",
+  "ip_inst": {
+    "xci_name": "BRAM_OrderBook_0_5",
+    "cell_name": "OrderBook_0",
+    "component_reference": "xilinx.com:module_ref:OrderBookDDR:1.0",
+    "ip_revision": "1",
+    "gen_directory": "../../../../../../Trading System.gen/sources_1/bd/BRAM/ip/BRAM_OrderBook_0_5",
+    "parameters": {
+      "component_parameters": {
+        "ORDER_CAPACITY": [ { "value": "16384", "value_src": "user", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "LEVEL_COUNT": [ { "value": "4096", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "BASE_PRICE": [ { "value": "2000000", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "TICK_SIZE": [ { "value": "100", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "Component_Name": [ { "value": "BRAM_OrderBook_0_5", "resolve_type": "user", "usage": "all" } ]
+      },
+      "model_parameters": {
+        "ORDER_CAPACITY": [ { "value": "16384", "resolve_type": "generated", "format": "long", "usage": "all" } ],
+        "LEVEL_COUNT": [ { "value": "4096", "resolve_type": "generated", "format": "long", "usage": "all" } ],
+        "BASE_PRICE": [ { "value": "2000000", "resolve_type": "generated", "format": "long", "usage": "all" } ],
+        "TICK_SIZE": [ { "value": "100", "resolve_type": "generated", "format": "long", "usage": "all" } ]
+      },
+      "project_parameters": {
+        "ARCHITECTURE": [ { "value": "zynq" } ],
+        "BASE_BOARD_PART": [ { "value": "digilentinc.com:zybo-z7-20:part0:1.2" } ],
+        "BOARD_CONNECTIONS": [ { "value": "" } ],
+        "DEVICE": [ { "value": "xc7z020" } ],
+        "PACKAGE": [ { "value": "clg400" } ],
+        "PREFHDL": [ { "value": "VHDL" } ],
+        "SILICON_REVISION": [ { "value": "" } ],
+        "SIMULATOR_LANGUAGE": [ { "value": "MIXED" } ],
+        "SPEEDGRADE": [ { "value": "-1" } ],
+        "STATIC_POWER": [ { "value": "" } ],
+        "TEMPERATURE_GRADE": [ { "value": "" } ]
+      },
+      "runtime_parameters": {
+        "IPCONTEXT": [ { "value": "IP_Integrator" } ],
+        "IPREVISION": [ { "value": "1" } ],
+        "MANAGED": [ { "value": "TRUE" } ],
+        "OUTPUTDIR": [ { "value": "../../../../../../Trading System.gen/sources_1/bd/BRAM/ip/BRAM_OrderBook_0_5" } ],
+        "SELECTEDSIMMODEL": [ { "value": "" } ],
+        "SHAREDDIR": [ { "value": "../../ipshared" } ],
+        "SWVERSION": [ { "value": "2025.1" } ],
+        "SYNTHESISFLOW": [ { "value": "OOC_HIERARCHICAL" } ]
+      }
+    },
+    "boundary": {
+      "ports": {
+        "clk": [ { "direction": "in" } ],
+        "rst": [ { "direction": "in" } ],
+        "parsed_valid": [ { "direction": "in" } ],
+        "parsed_type": [ { "direction": "in", "size_left": "2", "size_right": "0" } ],
+        "parsed_side": [ { "direction": "in" } ],
+        "parsed_order_id": [ { "direction": "in", "size_left": "31", "size_right": "0" } ],
+        "parsed_quantity": [ { "direction": "in", "size_left": "31", "size_right": "0" } ],
+        "parsed_price": [ { "direction": "in", "size_left": "31", "size_right": "0" } ],
+        "event_ready": [ { "direction": "out" } ],
+        "best_bid": [ { "direction": "out", "size_left": "31", "size_right": "0" } ],
+        "best_bid_size": [ { "direction": "out", "size_left": "31", "size_right": "0" } ],
+        "best_ask": [ { "direction": "out", "size_left": "31", "size_right": "0" } ],
+        "best_ask_size": [ { "direction": "out", "size_left": "31", "size_right": "0" } ],
+        "book_valid": [ { "direction": "out" } ],
+        "update_done": [ { "direction": "out" } ],
+        "event_error": [ { "direction": "out" } ],
+        "dbg_state": [ { "direction": "out", "size_left": "4", "size_right": "0" } ],
+        "dbg_state_change": [ { "direction": "out" } ],
+        "dbg_event_start": [ { "direction": "out" } ],
+        "dbg_event_index": [ { "direction": "out", "size_left": "19", "size_right": "0" } ],
+        "dbg_latency": [ { "direction": "out", "size_left": "15", "size_right": "0" } ],
+        "dbg_cycle": [ { "direction": "out", "size_left": "31", "size_right": "0" } ],
+        "dbg_event_type": [ { "direction": "out", "size_left": "2", "size_right": "0" } ],
+        "dbg_event_side": [ { "direction": "out" } ],
+        "dbg_order_id": [ { "direction": "out", "size_left": "31", "size_right": "0" } ],
+        "dbg_quantity": [ { "direction": "out", "size_left": "31", "size_right": "0" } ],
+        "dbg_price": [ { "direction": "out", "size_left": "31", "size_right": "0" } ],
+        "dbg_level": [ { "direction": "out", "size_left": "15", "size_right": "0" } ],
+        "dbg_probe_count": [ { "direction": "out", "size_left": "7", "size_right": "0" } ],
+        "dbg_path": [ { "direction": "out", "size_left": "21", "size_right": "0" } ],
+        "dbg_event_error": [ { "direction": "out" } ]
+      },
+      "interfaces": {
+        "rst": {
+          "vlnv": "xilinx.com:signal:reset:1.0",
+          "abstraction_type": "xilinx.com:signal:reset_rtl:1.0",
+          "mode": "slave",
+          "parameters": {
+            "POLARITY": [ { "value": "ACTIVE_HIGH", "value_src": "constant_prop", "value_permission": "bd_and_user", "resolve_type": "generated", "is_ips_inferred": true, "is_static_object": false } ],
+            "INSERT_VIP": [ { "value": "0", "resolve_type": "user", "format": "long", "usage": "simulation.rtl", "is_ips_inferred": true, "is_static_object": false } ]
+          },
+          "port_maps": {
+            "RST": [ { "physical_name": "rst" } ]
+          }
+        },
+        "clk": {
+          "vlnv": "xilinx.com:signal:clock:1.0",
+          "abstraction_type": "xilinx.com:signal:clock_rtl:1.0",
+          "mode": "slave",
+          "parameters": {
+            "ASSOCIATED_RESET": [ { "value": "rst", "value_src": "constant", "value_permission": "bd_and_user", "usage": "all" } ],
+            "FREQ_HZ": [ { "value": "111111115", "value_src": "user_prop", "value_permission": "bd_and_user", "resolve_type": "generated", "format": "long", "is_ips_inferred": true, "is_static_object": false } ],
+            "FREQ_TOLERANCE_HZ": [ { "value": "0", "value_permission": "bd_and_user", "resolve_type": "generated", "format": "long", "is_ips_inferred": true, "is_static_object": false } ],
+            "PHASE": [ { "value": "0.0", "value_permission": "bd_and_user", "resolve_type": "generated", "format": "float", "is_ips_inferred": true, "is_static_object": false } ],
+            "CLK_DOMAIN": [ { "value": "BRAM_processing_system7_0_0_FCLK_CLK0", "value_src": "default_prop", "value_permission": "bd_and_user", "resolve_type": "generated", "is_ips_inferred": true, "is_static_object": false } ],
+            "ASSOCIATED_BUSIF": [ { "value": "", "value_permission": "bd_and_user", "resolve_type": "generated", "is_ips_inferred": true, "is_static_object": false } ],
+            "ASSOCIATED_PORT": [ { "value": "", "value_permission": "bd_and_user", "resolve_type": "generated", "is_ips_inferred": true, "is_static_object": false } ],
+            "INSERT_VIP": [ { "value": "0", "resolve_type": "user", "format": "long", "usage": "simulation.rtl", "is_ips_inferred": true, "is_static_object": false } ]
+          },
+          "port_maps": {
+            "CLK": [ { "physical_name": "clk" } ]
+          }
+        }
+      }
+    }
+  }
+}
